@@ -1,0 +1,14 @@
+{
+  "name": "crm-trust-audit",
+  "version": "2.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Walks the open pipeline total in a CRM deals export down to the part that passes every check, with the file rows behind each step.",
+  "scripts": {
+    "test": "node --test",
+    "sample": "node bin/audit.js sample/deals-2026-12-01.csv --earlier sample/deals-2026-11-01.csv --as-of 2026-12-01",
+    "make-sample": "node scripts/make-sample.js"
+  },
+  "bin": { "crm-trust-audit": "bin/audit.js" },
+  "engines": { "node": ">=18" }
+}

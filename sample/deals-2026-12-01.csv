@@ -1,0 +1,181 @@
+Record ID,Deal name,Deal stage,Amount,Currency,Deal owner,Create date,Last activity date,Close date,Associated Company
+D-1001,Blue Teapot Logistics: Onboarding,Negotiation,40500,USD,Ada Pemberton,2026-09-22,2026-11-17,2027-02-14,Blue Teapot Logistics
+D-1002,Quiet Volcano Textiles: Expansion,Proposal sent,0,USD,Bruno Quillfeather,2026-09-07,2026-11-16,2026-12-17,Quiet Volcano Textiles
+D-1003,Paper Lantern Logistics: Onboarding,Proposal sent,18000,USD,Bruno Quillfeather,2026-11-13,2026-11-22,2027-03-28,Paper Lantern Logistics
+D-1004,Sleepy Glacier Robotics: Second site,Closed lost,74000,USD,Efua Marshwren,2026-10-04,2026-10-28,2026-10-28,Sleepy Glacier Robotics
+D-1005,Humming Anchor Textiles: Onboarding,Proposal sent,64500,USD,Ada Pemberton,2026-10-20,2026-11-16,2027-02-12,Humming Anchor Textiles
+D-1006,Moonpie Analytics: Sensors,Negotiation,55500,USD,Dmitri Oakhollow,2026-10-29,2026-11-21,2026-12-14,Moonpie Analytics
+D-1007,Marble Kite Analytics: Platform rollout,Closed lost,63000,USD,Efua Marshwren,2026-09-16,2026-10-27,2026-10-27,Marble Kite Analytics
+D-1008,Lantern & Daughters: Onboarding,Proposal sent,31500,USD,Bruno Quillfeather,2026-09-24,2026-11-15,2027-03-20,Lantern & Daughters
+D-1009,Salt Lantern Labs: Sensors,Negotiation,37500,USD,Ada Pemberton,2026-09-07,2026-10-10,2027-01-14,Salt Lantern Labs
+D-1010,Brass Heron Robotics: Pilot,Contract sent,89000,USD,Ada Pemberton,2026-09-10,2026-11-08,2027-01-26,Brass Heron Robotics
+D-1011,Marble Kite Labs: Support plan,Qualification,6000,USD,Carmen Vantablue,2026-11-17,2026-11-28,2026-12-06,Marble Kite Labs
+D-1012,Salt Lantern Foods: Pilot,Qualification,79000,USD,Dmitri Oakhollow,2026-09-03,2026-11-06,2027-03-09,Salt Lantern Foods
+D-1013,Paper Lantern Analytics: Second site,Contract sent,15500,USD,Efua Marshwren,2026-11-09,2026-11-09,2027-01-01,Paper Lantern Analytics
+D-1014,Paper Lantern Analytics: Sensors,Discovery,18000,USD,Ada Pemberton,2026-11-26,2026-11-26,2026-12-29,Paper Lantern Analytics
+D-1015,Cloud Turnip Labs: Support plan,Proposal sent,60500,USD,Carmen Vantablue,2026-10-29,,2027-03-27,Cloud Turnip Labs
+D-1016,Moonpie Analytics: Expansion,Proposal sent,44000,USD,Dmitri Oakhollow,2026-10-24,2026-11-16,2027-02-13,Moonpie Analytics
+D-1017,Copper Walrus Robotics: Sensors,Closed won,59500,USD,Bruno Quillfeather,2026-03-09,2026-05-29,2026-05-29,Copper Walrus Robotics
+D-1018,Humming Anchor Robotics: Data project,Contract sent,75000,USD,Bruno Quillfeather,2026-07-04,2026-11-28,2026-12-12,Humming Anchor Robotics
+D-1019,Paper Lantern Foods: Support plan,Closed won,46000,USD,Bruno Quillfeather,2026-04-19,2026-05-30,2026-05-30,Paper Lantern Foods
+D-1020,Cloud Turnip Robotics: Expansion,Qualification,15500,USD,Ada Pemberton,2026-11-24,2026-11-24,2027-01-30,Cloud Turnip Robotics
+D-1021,Cloud Turnip Logistics: Support plan,Proposal sent,34000,USD,Ada Pemberton,2026-09-18,2026-11-11,2027-03-04,Cloud Turnip Logistics
+D-1022,Quiet Volcano Labs: Pilot,Proposal sent,35500,USD,Ada Pemberton,2026-11-06,2026-11-24,2026-12-27,Quiet Volcano Labs
+D-1023,Marble Kite Logistics: Data project,Closed won,59000,USD,Dmitri Oakhollow,2026-04-16,2026-07-07,2026-07-07,Marble Kite Logistics
+D-1024,Cloud Turnip Logistics: Pilot,Negotiation,48000,USD,Ada Pemberton,2026-10-07,2026-11-13,2027-01-15,Cloud Turnip Logistics
+D-1025,Brass Heron Robotics: Sensors,Proposal sent,86000,USD,Ada Pemberton,2026-11-10,2026-11-10,2026-12-15,Brass Heron Robotics
+D-1026,Brass Heron Analytics: Second site,Qualification,62500,USD,Ada Pemberton,2026-11-26,2026-11-26,2026-12-31,Brass Heron Analytics
+D-1027,Copper Walrus Textiles: Support plan,Closed won,45000,USD,Efua Marshwren,2026-06-22,2026-10-21,2026-10-21,Copper Walrus Textiles
+D-1028,Salt Lantern Labs: Pilot,Discovery,56000,USD,Ada Pemberton,2026-11-26,2026-11-26,2027-03-18,Salt Lantern Labs
+D-1029,Sleepy Glacier Logistics: Data project,Closed won,87000,USD,Ada Pemberton,2026-09-06,2026-09-28,2026-09-28,Sleepy Glacier Logistics
+D-1030,Moonpie Robotics: Second site,Qualification,11500,USD,Dmitri Oakhollow,2026-11-19,2026-11-20,2027-01-09,Moonpie Robotics
+D-1031,Salt Lantern Robotics: Platform rollout,Discovery,29000,USD,Carmen Vantablue,2026-11-09,2026-11-27,2027-02-08,Salt Lantern Robotics
+D-1032,Brass Heron Labs: Data project,Qualification,14000,USD,Deactivated/Removed (lena.thornapple@thistle-and-sprocket.example),2026-11-18,2026-11-29,2026-12-22,Brass Heron Labs
+D-1033,Pickled Comet Foods: Second site,Discovery,78000,USD,Efua Marshwren,2026-11-21,2026-11-21,2026-12-09,Pickled Comet Foods
+D-1034,Tin Otter Textiles: Upgrade,Discovery,50500,USD,Dmitri Oakhollow,2026-10-25,2026-11-09,2027-02-21,Tin Otter Textiles
+D-1035,Paper Lantern Logistics: Onboarding,Proposal sent,61000,USD,Ada Pemberton,2026-09-25,2026-11-14,2026-12-22,Paper Lantern Logistics
+D-1036,Sleepy Glacier Labs: Onboarding,Contract sent,20500,USD,Efua Marshwren,2026-09-19,2026-11-03,2027-01-21,Sleepy Glacier Labs
+D-1037,Paper Lantern Robotics: Pilot,Negotiation,59000,USD,Bruno Quillfeather,2026-09-13,2026-10-17,2026-12-16,Paper Lantern Robotics
+D-1038,Sleepy Glacier Logistics: Sensors,Closed won,76500,USD,Ada Pemberton,2026-04-08,2026-05-30,2026-05-30,Sleepy Glacier Logistics
+D-1039,Blue Teapot Labs: Upgrade,Qualification,14000,USD,Efua Marshwren,2026-09-22,2026-11-15,2026-12-21,Blue Teapot Labs
+D-1040,Quiet Volcano Labs: Pilot,Closed lost,27500,USD,Bruno Quillfeather,2026-07-14,2026-10-02,2026-10-02,Quiet Volcano Labs
+D-1041,Copper Walrus Logistics: Sensors,Qualification,58000,USD,Efua Marshwren,2026-11-03,2026-11-03,2027-03-04,Copper Walrus Logistics
+D-1042,Tin Otter Textiles: Renewal,Proposal sent,76000,USD,Carmen Vantablue,2026-10-17,2026-11-18,2026-12-09,Tin Otter Textiles
+D-1043,Cloud Turnip Analytics: Support plan,Closed won,65000,USD,Efua Marshwren,2026-06-17,2026-09-29,2026-09-29,Cloud Turnip Analytics
+D-1044,Moonpie Textiles: Second site,Proposal sent,86000,USD,Ada Pemberton,2026-10-11,2026-11-29,2027-03-21,Moonpie Textiles
+D-1045,Tin Otter Textiles: Pilot,Discovery,29500,USD,Efua Marshwren,2026-11-07,2026-11-08,2027-01-27,Tin Otter Textiles
+D-1046,Cloud Turnip Labs: Sensors,Negotiation,87500,USD,Carmen Vantablue,2026-09-19,2026-10-31,2026-12-17,Cloud Turnip Labs
+D-1047,Velvet Anvil Labs: Second site,Closed won,26500,USD,Efua Marshwren,2026-09-20,2026-10-19,2026-10-19,Velvet Anvil Labs
+D-1048,Copper Walrus Analytics: Sensors,Closed won,68000,USD,Bruno Quillfeather,2026-02-21,2026-05-16,2026-05-16,Copper Walrus Analytics
+D-1049,Blue Teapot Textiles: Support plan,Closed won,66500,USD,Efua Marshwren,2026-05-23,2026-06-22,2026-06-22,Blue Teapot Textiles
+D-1050,Salt Lantern Labs: Support plan,Contract sent,11500,USD,Ada Pemberton,2026-09-10,2026-11-07,2027-01-04,Salt Lantern Labs
+D-1051,Brass Heron Logistics: Data project,Contract sent,22000,USD,Efua Marshwren,2026-09-22,2026-11-28,2027-02-24,Brass Heron Logistics
+D-1052,Pickled Comet Textiles: Onboarding,Qualification,20000,USD,Dmitri Oakhollow,2026-10-24,2026-11-07,2026-12-10,Pickled Comet Textiles
+D-1053,Sleepy Glacier Labs: Support plan,Negotiation,38500,USD,Carmen Vantablue,2026-11-13,2026-11-30,2027-01-20,Sleepy Glacier Labs
+D-1054,Sleepy Glacier Analytics: Pilot,Closed lost,45500,USD,Carmen Vantablue,2026-07-21,2026-11-25,2026-11-25,Sleepy Glacier Analytics
+D-1055,Humming Anchor Foods: Second site,Qualification,25000,USD,Dmitri Oakhollow,2026-11-02,2026-11-04,2026-12-08,Humming Anchor Foods
+D-1056,Paper Lantern Logistics: Onboarding,Negotiation,61000,USD,Efua Marshwren,2026-10-09,2026-11-18,2027-01-15,Paper Lantern Logistics
+D-1057,Sleepy Glacier Logistics: Second site,Proposal sent,48500,USD,Bruno Quillfeather,2026-09-05,2026-10-04,2027-03-15,Sleepy Glacier Logistics
+D-1058,Brass Heron Robotics: Expansion,Proposal sent,89500,USD,Dmitri Oakhollow,2026-11-17,2026-11-17,2026-12-12,Brass Heron Robotics
+D-1059,Sleepy Glacier Textiles: Expansion,Closed won,76000,USD,Carmen Vantablue,2026-06-23,2026-08-05,2026-08-05,Sleepy Glacier Textiles
+D-1060,Paper Lantern Logistics: Onboarding ,Negotiation,61000,USD,,2026-11-01,2026-11-11,2026-12-19,Paper Lantern Logistics LLC
+D-1061,Sleepy Glacier Analytics: Renewal,Closed lost,52500,USD,Carmen Vantablue,2026-08-12,2026-10-24,2026-10-24,Sleepy Glacier Analytics
+D-1062,Paper Lantern Analytics: Upgrade,Qualification,16000,USD,Bruno Quillfeather,2026-09-13,2026-11-21,2026-11-30,Paper Lantern Analytics
+D-1063,Copper Walrus Analytics: Pilot,Contract sent,64000,USD,Dmitri Oakhollow,2026-02-04,2026-08-03,2026-10-22,Copper Walrus Analytics
+D-1064,Quiet Volcano Analytics: Renewal,Closed won,12500,USD,Bruno Quillfeather,2026-06-17,2026-08-19,2026-08-19,Quiet Volcano Analytics
+D-1065,Blue Teapot Analytics: Pilot,Contract sent,21500,USD,Bruno Quillfeather,2026-10-05,2026-11-16,2027-01-25,Blue Teapot Analytics
+D-1066,Brass Heron Labs: Second site,Discovery,79500,USD,Ada Pemberton,2026-10-31,2026-11-05,2027-03-23,Brass Heron Labs
+D-1067,Tin Otter Labs: Expansion,Discovery,6000,USD,Efua Marshwren,2026-10-09,2026-11-28,2026-12-24,Tin Otter Labs
+D-1068,Quiet Volcano Analytics: Support plan,Qualification,72000,USD,Bruno Quillfeather,2026-11-19,2026-11-19,2026-12-07,Quiet Volcano Analytics
+D-1069,Pickled Comet Labs: Data project,Negotiation,30000,USD,Carmen Vantablue,2026-11-21,2026-11-21,2027-03-22,Pickled Comet Labs
+D-1070,Copper Walrus Analytics: Expansion,Discovery,33000,USD,Ada Pemberton,2026-10-23,2026-11-30,2027-02-06,Copper Walrus Analytics
+D-1071,Sleepy Glacier Robotics: Upgrade,Negotiation,30000,USD,Efua Marshwren,2026-09-15,2026-11-18,2026-12-13,Sleepy Glacier Robotics
+D-1072,Cloud Turnip Robotics: Platform rollout,Discovery,20000,USD,Ada Pemberton,2026-09-21,2026-11-24,2026-12-17,Cloud Turnip Robotics
+D-1073,Humming Anchor Logistics: Upgrade,Proposal sent,33500,USD,Bruno Quillfeather,2026-11-22,2026-11-22,2027-01-29,Humming Anchor Logistics
+D-1074,Velvet Anvil Analytics: Second site,Proposal sent,42000,USD,Bruno Quillfeather,2026-10-21,2026-11-23,2027-03-08,Velvet Anvil Analytics
+D-1075,Velvet Anvil Analytics: Second site,Discovery,42000,USD,Efua Marshwren,2026-10-20,2026-11-12,2027-02-16,Velvet Anvil Analytics
+D-1076,Paper Lantern Textiles: Renewal,Closed won,16500,USD,Carmen Vantablue,2026-09-28,2026-11-27,2026-11-27,Paper Lantern Textiles
+D-1077,Tin Otter Analytics: Pilot,Discovery,75500,USD,Ada Pemberton,2026-11-07,2026-11-20,2027-02-04,Tin Otter Analytics
+D-1078,Blue Teapot Labs: Second site,Discovery,38000,USD,Ada Pemberton,2026-09-06,2026-11-08,2027-03-09,Blue Teapot Labs
+D-1079,SLEEPY GLACIER ROBOTICS - UPGRADE,Contract sent,30000,USD,Carmen Vantablue,2026-10-18,2026-11-10,2027-03-15,"Sleepy Glacier Robotics, Inc."
+D-1080,Velvet Anvil Textiles: Second site,Negotiation,71500,USD,Dmitri Oakhollow,2026-10-16,2026-11-26,2027-01-07,Velvet Anvil Textiles
+D-1081,Salt Lantern Logistics: Second site,Proposal sent,50000,USD,Dmitri Oakhollow,2026-09-27,2026-11-06,2027-02-03,Salt Lantern Logistics
+D-1082,Velvet Anvil Logistics: Support plan,Qualification,,USD,Bruno Quillfeather,2026-09-25,2026-11-19,2027-03-24,Velvet Anvil Logistics
+D-1083,Pickled Comet Labs: Platform rollout,Discovery,18000,USD,Efua Marshwren,2026-11-05,2026-11-20,2027-02-23,Pickled Comet Labs
+D-1084,Blue Teapot Foods: Expansion,Proposal sent,32500,USD,Dmitri Oakhollow,2026-09-30,2026-11-13,2027-03-11,Blue Teapot Foods
+D-1085,Velvet Anvil Analytics: Pilot,Contract sent,90000,USD,Efua Marshwren,2026-11-23,2026-11-23,2026-12-14,Velvet Anvil Analytics
+D-1086,Tin Otter Logistics: Renewal,Qualification,32000,USD,Efua Marshwren,2026-11-16,2026-11-17,2027-02-18,Tin Otter Logistics
+D-1087,Marble Kite Logistics: Upgrade,Proposal sent,21500,USD,Efua Marshwren,2026-10-11,2026-11-21,2027-03-14,Marble Kite Logistics
+D-1088,Salt Lantern Foods: Platform rollout,Closed lost,85000,USD,Ada Pemberton,2026-05-01,2026-08-08,2026-08-08,Salt Lantern Foods
+D-1089,Blue Teapot Foods: Data project,Negotiation,24000,USD,Efua Marshwren,2026-09-02,2026-12-01,2027-01-14,Blue Teapot Foods
+D-1090,Sleepy Glacier Robotics: Expansion,Qualification,63500,USD,Ada Pemberton,2026-09-27,2026-11-23,2027-01-21,Sleepy Glacier Robotics
+D-1091,Salt Lantern Analytics: Onboarding,Closed won,31000,USD,Efua Marshwren,2026-05-25,2026-07-31,2026-07-31,Salt Lantern Analytics
+D-1092,Copper Walrus Textiles: Upgrade,Contract sent,49500,USD,Bruno Quillfeather,2026-11-26,2026-11-26,2027-03-28,Copper Walrus Textiles
+D-1093,Quiet Volcano Logistics: Support plan,Contract sent,26500,USD,Dmitri Oakhollow,2026-11-08,2026-11-14,2027-02-05,Quiet Volcano Logistics
+D-1094,Pickled Comet Robotics: Pilot,Closed won,66500,USD,Bruno Quillfeather,2026-05-19,2026-06-24,2026-06-24,Pickled Comet Robotics
+D-1095,Moonpie Labs: Second site,Qualification,44000,USD,Efua Marshwren,2026-10-24,2026-11-06,2027-03-19,Moonpie Labs
+D-1096,Paper Lantern Labs: Pilot,Closed won,18000,USD,Dmitri Oakhollow,2026-11-06,2026-11-26,2026-11-26,Paper Lantern Labs
+D-1097,Copper Walrus Robotics: Onboarding,Negotiation,75500,USD,Efua Marshwren,2026-11-19,,2027-01-08,Copper Walrus Robotics
+D-1098,Velvet Anvil Foods: Onboarding,Negotiation,84000,USD,Ada Pemberton,2026-05-04,2026-11-05,2027-03-24,Velvet Anvil Foods
+D-1099,Copper Walrus Robotics: Platform rollout,Qualification,35000,USD,Bruno Quillfeather,2026-10-03,2026-11-27,2026-11-19,Copper Walrus Robotics
+D-1100,Salt Lantern Foods: Support plan,Contract sent,7000,USD,Ada Pemberton,2026-10-28,2026-11-18,2027-02-27,Salt Lantern Foods
+D-1101,Moonpie Logistics: Upgrade,Closed won,62500,USD,Ada Pemberton,2026-05-02,2026-07-18,2026-07-18,Moonpie Logistics
+D-1102,Brass Heron Logistics: Onboarding,Closed won,8000,USD,Carmen Vantablue,2026-09-13,2026-11-26,2026-11-26,Brass Heron Logistics
+D-1103,Brass Heron Labs: Sensors,Negotiation,72000,USD,Carmen Vantablue,2026-09-07,2026-11-26,2027-01-05,Brass Heron Labs
+D-1104,Velvet Anvil Robotics: Sensors,Contract sent,73000,USD,Dmitri Oakhollow,2026-09-09,2026-11-10,2027-03-13,Velvet Anvil Robotics
+D-1105,Marble Kite Robotics: Sensors,Qualification,82000,USD,Carmen Vantablue,2026-08-26,2026-11-12,2026-12-29,Marble Kite Robotics
+D-1106,Quiet Volcano Logistics: Expansion,Discovery,47500,USD,Carmen Vantablue,2026-10-04,2026-11-05,2027-01-07,Quiet Volcano Logistics
+D-1107,Pickled Comet Textiles: Second site,Closed won,66500,USD,Dmitri Oakhollow,2026-09-15,2026-11-10,2026-11-10,Pickled Comet Textiles
+D-1108,Quiet Volcano Logistics: Upgrade,Proposal sent,68000,USD,Carmen Vantablue,2026-11-27,2026-11-27,2027-01-07,Quiet Volcano Logistics
+D-1109,Brass Heron Robotics: Platform rollout,Discovery,68500,USD,Ada Pemberton,2026-09-12,2026-11-11,2026-10-29,Brass Heron Robotics
+D-1110,Pickled Comet Textiles: Data project,Closed won,56000,USD,Carmen Vantablue,2026-09-16,2026-11-17,2026-11-17,Pickled Comet Textiles
+D-1111,Velvet Anvil Logistics: Data project,Closed won,74500,USD,Dmitri Oakhollow,2026-01-22,2026-06-11,2026-06-11,Velvet Anvil Logistics
+D-1112,Marble Kite Logistics: Platform rollout,Closed lost,59000,USD,,2026-08-03,2026-10-17,2026-10-17,Marble Kite Logistics
+D-1113,Tin Otter Foods: Second site,Proposal sent,58500,USD,Carmen Vantablue,2026-11-08,2026-11-26,2027-01-25,Tin Otter Foods
+D-1114,Velvet Anvil Robotics: Platform rollout,Qualification,68500,USD,Carmen Vantablue,2026-10-17,2026-11-09,2027-02-08,Velvet Anvil Robotics
+D-1115,Blue Teapot Analytics: Upgrade,Contract sent,49000,USD,Bruno Quillfeather,2026-10-08,2026-11-06,2027-01-18,Blue Teapot Analytics
+D-1116,Marble Kite Foods: Second site,Closed won,27500,USD,Bruno Quillfeather,2026-04-02,2026-05-17,2026-05-17,Marble Kite Foods
+D-1117,Sleepy Glacier Logistics: Renewal,Closed won,7000,USD,Efua Marshwren,2026-09-09,2026-10-18,2026-10-18,Sleepy Glacier Logistics
+D-1118,Quiet Volcano Logistics: Platform rollout,Proposal sent,,USD,Ada Pemberton,2026-09-24,2026-11-03,2027-02-03,Quiet Volcano Logistics
+D-1119,Marble Kite Analytics: Renewal,Closed won,32500,USD,Carmen Vantablue,2026-08-21,2026-10-18,2026-10-18,Marble Kite Analytics
+D-1120,Humming Anchor Textiles: Data project,Negotiation,68500,USD,Bruno Quillfeather,2026-11-26,2026-11-26,2027-01-05,Humming Anchor Textiles
+D-1121,Paper Lantern Textiles: Onboarding,Proposal sent,10500,USD,Ada Pemberton,2026-11-01,2026-11-17,2027-02-20,Paper Lantern Textiles
+D-1122,Pickled Comet Robotics: Data project,Contract sent,13000,USD,Bruno Quillfeather,2026-10-07,2026-11-22,2027-02-15,Pickled Comet Robotics
+D-1123,Humming Anchor Logistics: Support plan,Proposal sent,17000,USD,Dmitri Oakhollow,2026-10-11,2026-11-26,2026-10-15,Humming Anchor Logistics
+D-1124,Tin Otter Robotics: Onboarding,Closed won,88500,USD,Ada Pemberton,2026-05-25,2026-07-25,2026-07-25,Tin Otter Robotics
+D-1125,Pickled Comet Robotics: Onboarding,Contract sent,54500,USD,Dmitri Oakhollow,2026-11-13,2026-11-24,2027-02-19,Pickled Comet Robotics
+D-1126,Marble Kite Foods: Platform rollout,Discovery,26000,USD,,2026-09-29,2026-11-06,2027-02-08,Marble Kite Foods
+D-1127,Salt Lantern Analytics: Sensors,Negotiation,26500,USD,Carmen Vantablue,2026-10-26,2026-11-06,2026-12-27,Salt Lantern Analytics
+D-1128,Quiet Volcano Labs: Renewal,Negotiation,61000,USD,Carmen Vantablue,2026-10-14,2026-11-04,2026-12-01,Quiet Volcano Labs
+D-1129,Brass Heron Robotics: Data project,Contract sent,54500,USD,Bruno Quillfeather,2026-09-27,2026-11-21,2026-12-07,Brass Heron Robotics
+D-1130,Paper Lantern Labs: Support plan,Negotiation,6500,USD,Bruno Quillfeather,2026-11-17,2026-11-17,2027-02-22,Paper Lantern Labs
+D-1131,Moonpie Logistics: Second site,Qualification,,USD,,2026-10-18,2026-10-21,2027-03-12,Moonpie Logistics
+D-1132,Sleepy Glacier Analytics: Second site,Closed won,12500,USD,Bruno Quillfeather,2026-09-23,2026-11-20,2026-11-20,Sleepy Glacier Analytics
+D-1133,Sleepy Glacier Analytics: Support plan,Closed lost,85000,USD,Ada Pemberton,2026-09-24,2026-10-29,2026-10-29,Sleepy Glacier Analytics
+D-1134,Moonpie Foods: Data project,Qualification,82500,USD,Ada Pemberton,2026-10-10,2026-11-13,2026-12-07,Moonpie Foods
+D-1135,Cloud Turnip Foods: Support plan,Negotiation,12500,USD,Bruno Quillfeather,2026-09-13,2026-11-15,2026-12-13,Cloud Turnip Foods
+D-1136,Paper Lantern Foods: Data project,Proposal sent,13500,USD,Ada Pemberton,2026-09-19,2026-11-09,2027-02-08,Paper Lantern Foods
+D-1137,Blue Teapot Textiles: Upgrade,Discovery,75500,USD,Bruno Quillfeather,2026-09-30,2026-11-23,2027-01-10,Blue Teapot Textiles
+D-1138,Marble Kite Labs: Second site,Contract sent,33500,USD,Unassigned,2026-11-22,2026-11-22,2027-02-13,Marble Kite Labs
+D-1139,Paper Lantern Analytics: Renewal,Closed lost,65500,USD,Bruno Quillfeather,2026-07-11,2026-09-10,2026-09-10,Paper Lantern Analytics
+D-1140,Tin Otter Labs: Pilot,Qualification,65000,USD,Efua Marshwren,2026-08-27,2026-11-14,2027-03-27,Tin Otter Labs
+D-1141,Moonpie Robotics: Support plan,Closed won,68000,USD,Carmen Vantablue,2026-09-19,2026-11-18,2026-11-18,Moonpie Robotics
+D-1142,Copper Walrus Labs: Licence 2026,Proposal sent,27000,USD,Ada Pemberton,2026-11-10,2026-12-01,2027-03-02,Copper Walrus Labs
+D-1143,Quiet Volcano Robotics: Platform rollout,Closed lost,65000,USD,Efua Marshwren,2026-05-27,2026-09-12,2026-09-12,Quiet Volcano Robotics
+D-1144,Cloud Turnip Textiles: Sensors,Contract sent,77000,USD,Bruno Quillfeather,2026-10-27,2026-11-30,2027-02-05,Cloud Turnip Textiles
+D-1145,Paper Lantern Foods: Renewal,Qualification,22500,USD,Ada Pemberton,2026-09-14,2026-09-18,2027-02-17,Paper Lantern Foods
+D-1146,Copper Walrus Analytics: Onboarding,Contract sent,71500,USD,Efua Marshwren,2026-11-15,2026-11-22,2027-03-04,Copper Walrus Analytics
+D-1147,Copper Walrus Labs: Licence 2027,Qualification,72000,USD,Bruno Quillfeather,2026-09-19,2026-11-26,2026-12-23,Copper Walrus Labs
+D-1148,Quiet Volcano Labs: Second site,Negotiation,72500,USD,Carmen Vantablue,2026-09-14,2026-11-04,2027-02-25,Quiet Volcano Labs
+D-1149,Velvet Anvil Foods: Support plan,Closed lost,18500,USD,Dmitri Oakhollow,2026-06-12,2026-07-28,2026-07-28,Velvet Anvil Foods
+D-1150,Brass Heron Textiles: Renewal,Qualification,72500,USD,Efua Marshwren,2026-10-09,2026-11-11,2027-03-27,Brass Heron Textiles
+D-1151,Paper Lantern Logistics: Data project,Closed won,10000,USD,Efua Marshwren,2026-06-05,2026-08-16,2026-08-16,Paper Lantern Logistics
+D-1152,Salt Lantern Robotics: Sensors,Closed won,51000,USD,Bruno Quillfeather,2026-09-04,2026-10-30,2026-10-30,Salt Lantern Robotics
+D-1153,Salt Lantern Labs: Upgrade,Negotiation,48500,USD,Carmen Vantablue,2026-09-26,2026-11-01,2026-12-27,Salt Lantern Labs
+D-1154,Copper Walrus Analytics: Second site,Closed lost,13000,USD,Bruno Quillfeather,2026-09-16,2026-11-10,2026-11-10,Copper Walrus Analytics
+D-1155,Salt Lantern Logistics: Onboarding,Contract sent,54000,USD,Carmen Vantablue,2026-09-12,,2026-12-12,Salt Lantern Logistics
+D-1156,Sleepy Glacier Logistics: Expansion,Proposal sent,46500,USD,Dmitri Oakhollow,2026-10-10,2026-11-30,2027-03-13,Sleepy Glacier Logistics
+D-1157,Paper Lantern Analytics: Expansion,Contract sent,43000,USD,Bruno Quillfeather,2026-11-21,2026-11-21,2027-02-08,Paper Lantern Analytics
+D-1158,Marble Kite Labs: Renewal,Negotiation,76500,USD,Efua Marshwren,2026-11-10,2026-11-14,2027-02-27,Marble Kite Labs
+D-1159,Sleepy Glacier Robotics: Platform rollout,Contract sent,12500,USD,Bruno Quillfeather,2026-11-08,2026-11-08,2027-01-23,Sleepy Glacier Robotics
+D-1160,Moonpie Analytics: Upgrade,Closed lost,18000,USD,Efua Marshwren,2026-05-24,2026-07-21,2026-07-21,Moonpie Analytics
+D-1161,Salt Lantern Foods: Sensors,Discovery,15500,USD,,2026-09-05,2026-11-12,2026-12-15,Salt Lantern Foods
+D-1162,Blue Teapot Analytics: Second site,Discovery,74000,USD,Dmitri Oakhollow,2026-11-01,2026-11-13,2026-12-10,Blue Teapot Analytics
+D-1163,Pickled Comet Logistics: Upgrade,Proposal sent,88000,USD,Bruno Quillfeather,2026-09-04,2026-11-25,2027-03-11,Pickled Comet Logistics
+D-1164,Salt Lantern Foods: Upgrade,Closed won,76000,USD,Efua Marshwren,2026-07-15,2026-10-19,2026-10-19,Salt Lantern Foods
+D-1165,Velvet Anvil Robotics: Data project,Closed won,76500,USD,Efua Marshwren,2026-03-28,2026-06-17,2026-06-17,Velvet Anvil Robotics
+D-1166,Tin Otter Foods: Sensors,Discovery,35500,USD,Ada Pemberton,2026-10-26,2026-11-18,2027-03-16,Tin Otter Foods
+D-1167,Brass Heron Textiles: Support plan,Closed won,17000,USD,Dmitri Oakhollow,2026-08-02,2026-08-22,2026-08-22,Brass Heron Textiles
+D-1168,Moonpie Labs: Pilot,Closed won,17500,USD,Efua Marshwren,2026-06-02,2026-08-18,2026-08-18,Moonpie Labs
+D-1169,Tin Otter Foods: Support plan,Closed won,54000,USD,Dmitri Oakhollow,2026-09-07,2026-10-06,2026-10-06,Tin Otter Foods
+D-1170,Marble Kite Robotics: Onboarding,Contract sent,56000,USD,Ada Pemberton,2026-07-04,,2026-11-19,Marble Kite Robotics
+D-1171,Brass Heron Foods: Upgrade,Negotiation,20500,USD,Ada Pemberton,2026-10-26,2026-11-23,2027-02-26,Brass Heron Foods
+D-1172,Sleepy Glacier Robotics: Sensors,Discovery,27500,USD,Carmen Vantablue,2026-11-26,2026-11-26,2027-02-08,Sleepy Glacier Robotics
+D-1173,Copper Walrus Textiles: Sensors,Closed lost,52500,USD,Dmitri Oakhollow,2026-09-05,2026-11-08,2026-11-08,Copper Walrus Textiles
+D-1174,Moonpie Analytics: Second site,Closed won,79500,USD,Efua Marshwren,2026-04-20,2026-07-06,2026-07-06,Moonpie Analytics
+D-1175,Copper Walrus Analytics: Upgrade,Negotiation,55000,USD,Ada Pemberton,2026-10-17,2026-11-17,2027-03-14,Copper Walrus Analytics
+D-1176,Pickled Comet Foods: Upgrade,Qualification,87500,USD,Dmitri Oakhollow,2026-11-19,2026-11-30,2027-02-02,Pickled Comet Foods
+D-1177,Velvet Anvil Foods: Expansion,Proposal sent,87000,USD,Ada Pemberton,2026-11-13,2026-11-14,2026-12-31,Velvet Anvil Foods
+D-1178,Copper Walrus Analytics: Platform rollout,Qualification,40500,USD,Dmitri Oakhollow,2026-09-20,2026-11-05,2027-01-19,Copper Walrus Analytics
+D-1179,Tin Otter Labs: Onboarding,Negotiation,12000,USD,Ada Pemberton,2026-09-20,2026-11-13,2026-11-12,Tin Otter Labs
+D-1180,Copper Walrus Labs: Support plan,Negotiation,23500,USD,,2026-09-17,2026-11-21,2026-11-09,Copper Walrus Labs

@@ -1,0 +1,142 @@
+/* crm-trust-audit: core + identity. Built 2026-12-14. */
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Red Hat Mono"; font-style: normal; font-display: swap; font-weight: 100 900; src: url("fonts/red-hat-mono-latin-wght-normal.woff2") format("woff2"); }
+/* Core layer. Same in every product. It reads only semantic tokens, so a new identity changes the look and never the structure.
+   Tier 1 scales (primitives), tier 2 roles (set by the identity build), tier 3 components (below). Rules: docs/RULES.md. */
+
+:root {
+  /* Tier 1: primitive scales. n px in the name = n px. Spacing is a 4px grid with 2px for hairline nudges. */
+  --sp-2: 2px; --sp-4: 4px; --sp-8: 8px; --sp-12: 12px; --sp-16: 16px; --sp-24: 24px; --sp-32: 32px; --sp-40: 40px; --sp-48: 48px; --sp-64: 64px; --sp-80: 80px; --sp-96: 96px;
+  /* Type: 16px base, ratio 1.125 above it (18, 20, 23, 26, 32, 40 rounded), 14 and 12 below it for data and meta. A screen uses at most 4. */
+  --t-12: 0.75rem; --t-14: 0.875rem; --t-16: 1rem; --t-18: 1.125rem; --t-20: 1.25rem; --t-23: 1.4375rem; --t-26: 1.625rem; --t-32: 2rem; --t-40: 2.5rem;
+  /* Motion: Carbon's durations; Carbon's productive standard curve for changes in place and its productive entrance curve for things arriving (both checked against Carbon's motion page on 2026-11-16). Nothing in task UI runs longer than 400ms. */
+  --d-70: 70ms; --d-110: 110ms; --d-150: 150ms; --d-240: 240ms; --d-400: 400ms;
+  --ease-in-place: cubic-bezier(0.2, 0, 0.38, 0.9); --ease-enter: cubic-bezier(0, 0, 0.38, 0.9);
+  /* Row heights are Carbon's: 32 dense, 40 default, 48 touch. The identity picks one; the core raises it to 48 on touch screens. */
+  --row: 40px; --control: 40px;
+  --gut: 16px;
+  --focus: 2px solid var(--accent);
+}
+@media (pointer: coarse) { :root { --row: 48px; --control: 48px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ground); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 var(--t-16)/1.5 var(--font-text); font-optical-sizing: auto; }
+button, input, textarea, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-underline-offset: 3px; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); line-height: 1.2; text-wrap: balance; }
+p { margin: 0; max-width: 72ch; }
+[hidden] { display: none !important; }
+:focus-visible { outline: var(--focus); outline-offset: 2px; }
+.num, .fig-value, .row-fig, .amount { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; text-align: right; }
+.unit { color: var(--mute); }
+
+/* Shell */
+.top { display: flex; align-items: center; gap: var(--sp-24); padding: var(--sp-16) var(--gut) 0; max-width: 1280px; margin: 0 auto; }
+.wordmark { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); font-size: var(--t-23); line-height: 1; }
+.nav { display: flex; gap: var(--sp-24); flex: 1; overflow-x: auto; }
+.tab { background: none; border: 0; min-height: var(--control); padding: 0; font-size: var(--t-16); color: var(--mute); cursor: pointer; white-space: nowrap; box-shadow: inset 0 -2px 0 transparent; transition: color var(--d-110) var(--ease-in-place), box-shadow var(--d-110) var(--ease-in-place); }
+.tab[aria-current="true"] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--ink); }
+main { max-width: 1280px; margin: 0 auto; padding: var(--sp-24) var(--gut) var(--sp-96); }
+
+/* Ledger: a worklist is rows separated by one hairline, never cards. */
+.ledger { border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: var(--sp-12); align-items: center; min-height: var(--row); padding: var(--sp-8) var(--sp-8); border-bottom: 1px solid var(--line); cursor: pointer; transition: background-color var(--d-110) var(--ease-in-place); }
+.row:hover { background: var(--well); }
+.row[aria-selected="true"] { background: var(--well-2); }
+.row:active { transform: scale(0.995); transition: transform var(--d-70) var(--ease-enter); }
+.row-fig { font-size: var(--t-18); font-weight: 600; }
+.row-title { font-weight: 600; overflow-wrap: anywhere; }
+.row-sub { color: var(--mute); font-size: var(--t-14); overflow-wrap: anywhere; }
+.row-state { font-size: var(--t-14); white-space: nowrap; }
+.row-state[data-urgent] { font-weight: 700; }
+
+/* Figures: values in a row, separated by space, each with a one-word label. */
+.figs { display: flex; flex-wrap: wrap; gap: var(--sp-16) var(--sp-32); }
+.fig { display: flex; flex-direction: column; gap: var(--sp-4); min-width: 64px; }
+.fig-value { font-size: var(--t-26); font-weight: 600; line-height: 1.1; text-align: left; }
+.fig-label { font-size: var(--t-14); color: var(--mute); }
+
+/* Sheet: the detail of one object, beside the ledger on wide screens and over it on phones. */
+.sheet { padding: var(--sp-16) 0 var(--sp-48); }
+.sheet h2 { font-size: var(--t-23); }
+.sheet h3 { font-size: var(--t-16); margin-top: var(--sp-32); padding-top: var(--sp-12); border-top: 1px solid var(--line); }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--sp-48); }
+@media (min-width: 960px) { .cols { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); } .sheet { position: sticky; top: var(--sp-16); align-self: start; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain; } }
+
+/* Buttons: solid for the main action, outlined for the rest. Text never underlined to fake a button. */
+.btn { min-height: var(--control); padding: 0 var(--sp-16); border: 1px solid var(--ink); border-radius: var(--radius); background: transparent; color: var(--ink); font-weight: 600; cursor: pointer; transition: background-color var(--d-110) var(--ease-in-place), transform var(--d-70) var(--ease-enter); }
+.btn:hover { background: var(--well); }
+.btn:active { transform: scale(0.97); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { background: var(--accent-2); border-color: var(--accent-2); }
+.btn.danger { background: var(--danger); border-color: var(--danger); color: #FFFFFF; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.btn-icon { min-width: var(--control); padding: 0; }
+
+/* Fields: label above, error below, never a placeholder as the label. */
+.field { display: grid; gap: var(--sp-4); }
+.field label { font-size: var(--t-14); font-weight: 600; }
+.field input, .field select, .field textarea { min-height: var(--control); padding: 0 var(--sp-12); background: var(--ground); border: 1px solid var(--edge); border-radius: var(--radius); width: 100%; }
+.field textarea { padding: var(--sp-8) var(--sp-12); min-height: 96px; }
+.field input::placeholder, .field textarea::placeholder { color: var(--mute); }
+.field-error { color: var(--ink); font-size: var(--t-14); font-weight: 700; }
+
+/* Word: a status is a word in ink. Urgency is weight. There are no coloured shapes. */
+.word { font-size: var(--t-14); }
+.word[data-urgent] { font-weight: 700; }
+.kbd { font: 600 var(--t-12)/1 var(--font-mono); padding: var(--sp-4) var(--sp-8); border: 1px solid var(--edge); border-radius: var(--radius); }
+
+/* Count bar: appears when rows are selected; the only floating element. */
+.countbar { position: fixed; left: 50%; bottom: var(--sp-24); transform: translateX(-50%); display: flex; align-items: center; gap: var(--sp-16); padding: var(--sp-8) var(--sp-16); background: var(--ink); color: var(--ground); border-radius: var(--radius); box-shadow: var(--shadow); }
+.countbar .btn { border-color: var(--ground); color: var(--ground); }
+
+.empty { padding: var(--sp-48) var(--sp-8); font-size: var(--t-18); }
+.empty-next { color: var(--mute); font-size: var(--t-14); margin-top: var(--sp-8); }
+
+/* Phone: the sheet covers the ledger, one layer at a time. */
+@media (max-width: 959px) {
+  .top { flex-wrap: wrap; gap: 0 var(--sp-16); }
+  .nav { order: 3; flex: 1 0 100%; }
+  .sheet { display: none; position: fixed; inset: 0; z-index: 4; background: var(--ground); padding: var(--sp-12) var(--gut) var(--sp-96); overflow: auto; }
+  body.sheet-open .sheet { display: block; }
+  body.sheet-open { overflow: hidden; }
+}
+
+/* Preferences. Each signal is answered on its own (T17). */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; } .row:active, .btn:active { transform: none; } }
+@media (prefers-contrast: more) { .row, .ledger, .sheet h3 { border-color: var(--edge); } .row-sub, .fig-label, .unit { color: var(--ink-2); } }
+@media (forced-colors: active) { .btn, .field input, .field select, .field textarea, .kbd { border: 1px solid CanvasText; } .tab[aria-current="true"] { text-decoration: underline; } }
+
+/* Generated by scripts/build.mjs from the crm-trust-audit identity. Do not edit: change the identity and rebuild. */
+:root {
+  --ground: #FCFEFF;
+  --well: #F0F5F9;
+  --well-2: #E8ECF0;
+  --line: #DCE0E4;
+  --edge: #888D90;
+  --faint: #8E9396;
+  --mute: #606467;
+  --ink-2: #3A3E40;
+  --ink: #171A1C;
+  --accent-wash: #FFECE3;
+  --accent: #AC4D14;
+  --accent-2: #913C02;
+  --accent-ink: #FFFFFF;
+  --danger: #C5413A;
+  --series-2: #109FA0;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 8px 24px -8px rgba(0, 0, 0, 0.18);
+  --font-text: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --display-weight: 700;
+  --display-tracking: -0.02em;
+  --radius: 2px;
+  --row: 32px;
+  color-scheme: light;
+}
+@media (pointer: coarse) { :root { --row: 48px; } }
+
+/* Signature moment (the one rule block that belongs to this product only) */
+/* This page keeps its signature (the ruler) in page.css. */

@@ -1,0 +1,252 @@
+{
+  "asOf": "2026-12-01",
+  "earlier": "2026-11-01",
+  "expect": {
+    "D-1002": [
+      "noAmount"
+    ],
+    "D-1009": [
+      "pushed",
+      "quiet"
+    ],
+    "D-1015": [
+      "quiet"
+    ],
+    "D-1018": [
+      "aged"
+    ],
+    "D-1032": [
+      "noOwner"
+    ],
+    "D-1037": [
+      "quiet"
+    ],
+    "D-1046": [
+      "quiet"
+    ],
+    "D-1056": [
+      "duplicate"
+    ],
+    "D-1057": [
+      "quiet"
+    ],
+    "D-1060": [
+      "duplicate",
+      "noOwner"
+    ],
+    "D-1062": [
+      "pastClose"
+    ],
+    "D-1063": [
+      "pastClose",
+      "quiet",
+      "aged"
+    ],
+    "D-1067": [
+      "pushed"
+    ],
+    "D-1075": [
+      "duplicate"
+    ],
+    "D-1079": [
+      "duplicate"
+    ],
+    "D-1080": [
+      "pushed"
+    ],
+    "D-1082": [
+      "noAmount"
+    ],
+    "D-1090": [
+      "pushed"
+    ],
+    "D-1098": [
+      "aged"
+    ],
+    "D-1099": [
+      "pastClose"
+    ],
+    "D-1105": [
+      "aged"
+    ],
+    "D-1109": [
+      "pastClose"
+    ],
+    "D-1118": [
+      "noAmount"
+    ],
+    "D-1122": [
+      "pushed"
+    ],
+    "D-1123": [
+      "pastClose"
+    ],
+    "D-1126": [
+      "noOwner"
+    ],
+    "D-1131": [
+      "noOwner",
+      "quiet",
+      "noAmount"
+    ],
+    "D-1138": [
+      "noOwner"
+    ],
+    "D-1145": [
+      "quiet"
+    ],
+    "D-1155": [
+      "quiet"
+    ],
+    "D-1161": [
+      "noOwner"
+    ],
+    "D-1163": [
+      "pushed"
+    ],
+    "D-1170": [
+      "pastClose",
+      "quiet",
+      "aged"
+    ],
+    "D-1175": [
+      "pushed"
+    ],
+    "D-1179": [
+      "pastClose"
+    ],
+    "D-1180": [
+      "pastClose",
+      "noOwner"
+    ]
+  },
+  "duplicateGroups": [
+    [
+      "D-1074",
+      "D-1075"
+    ],
+    [
+      "D-1071",
+      "D-1079"
+    ],
+    [
+      "D-1035",
+      "D-1056",
+      "D-1060"
+    ]
+  ],
+  "pushedBy": {
+    "D-1009": 60,
+    "D-1067": 14,
+    "D-1080": 92,
+    "D-1090": 61,
+    "D-1122": 30,
+    "D-1163": 30,
+    "D-1175": 45
+  },
+  "nearMisses": [
+    {
+      "id": "D-1003",
+      "why": "same name and company, different amount"
+    },
+    {
+      "id": "D-1008",
+      "why": "same deal wording, different company"
+    },
+    {
+      "id": "D-1147",
+      "why": "same company, licence for a different year"
+    },
+    {
+      "id": "D-1040",
+      "why": "copy of an open deal, but closed lost"
+    },
+    {
+      "id": "D-1128",
+      "why": "closes on the as-of date"
+    },
+    {
+      "id": "D-1039",
+      "why": "close date moved 15 days earlier, not later"
+    },
+    {
+      "id": "D-1137",
+      "why": "close date moved 13 days later, under the 14 day line"
+    },
+    {
+      "id": "D-1076",
+      "why": "close date moved later, then the deal was won"
+    },
+    {
+      "id": "D-1112",
+      "why": "no owner, but closed lost"
+    },
+    {
+      "id": "D-1153",
+      "why": "last activity exactly 30 days ago"
+    },
+    {
+      "id": "D-1097",
+      "why": "no activity logged, created 12 days ago"
+    },
+    {
+      "id": "D-1140",
+      "why": "open exactly 96 days"
+    }
+  ],
+  "goneSinceEarlier": [
+    "D-901",
+    "D-902"
+  ],
+  "amountChanges": {
+    "upCount": 1,
+    "upAmount": 12000,
+    "downCount": 1,
+    "downAmount": 7500
+  },
+  "wonCycles": {
+    "n": 35,
+    "median": 60,
+    "p90": 96,
+    "longest": 140
+  },
+  "totals": {
+    "rows": 180,
+    "open": 131,
+    "won": 35,
+    "closedLost": 14,
+    "openAmount": 5907000,
+    "failCount": 36,
+    "failAmount": 1482500,
+    "steps": {
+      "duplicate": {
+        "count": 4,
+        "amount": 194000
+      },
+      "pastClose": {
+        "count": 8,
+        "amount": 292000
+      },
+      "pushed": {
+        "count": 7,
+        "amount": 334500
+      },
+      "noOwner": {
+        "count": 5,
+        "amount": 89000
+      },
+      "quiet": {
+        "count": 6,
+        "amount": 332000
+      },
+      "aged": {
+        "count": 3,
+        "amount": 241000
+      },
+      "noAmount": {
+        "count": 3,
+        "amount": 0
+      }
+    }
+  }
+}

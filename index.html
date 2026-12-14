@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'none'; img-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>CRM Trust Audit</title>
+  <link rel="stylesheet" href="web/product.css">
+  <link rel="stylesheet" href="web/page.css">
+</head>
+<body>
+  <header class="top">
+    <h1 class="wordmark">crm trust <span class="mark">audit</span></h1>
+    <div class="actions">
+      <p class="local">Read in this browser. Nothing is uploaded.</p>
+      <label class="btn primary file-btn">Open your deals export<input id="file" type="file" accept=".csv,.tsv,.txt,text/csv"></label>
+    </div>
+  </header>
+
+  <main>
+    <p class="field-error" id="error" role="alert" hidden></p>
+
+    <section id="mapper" hidden>
+      <h2 id="mapper-title"></h2>
+      <form id="mapper-form">
+        <div class="map-grid" id="mapper-fields"></div>
+        <div class="buttons">
+          <button class="btn primary" type="submit">Read the file</button>
+          <button class="btn" type="button" id="mapper-cancel">Back to the sample</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" hidden>
+      <p class="source" id="source"></p>
+
+      <nav class="nav periods" id="periods" aria-label="Period"></nav>
+
+      <div class="hero">
+        <div class="hero-figs" id="hero"></div>
+        <div class="buttons">
+          <button class="btn" type="button" id="download">Download fix list</button>
+          <button class="btn" type="button" id="copy">Copy summary</button>
+        </div>
+      </div>
+
+      <div class="ledger walk" id="walk"></div>
+      <p class="key" id="key"></p>
+
+      <form class="settings" id="settings">
+        <div class="field"><label for="asOf">As of</label><input id="asOf" type="date" required></div>
+        <div class="field"><label for="quietDays">No activity for (days)</label><input id="quietDays" type="number" min="0" step="1" inputmode="numeric" required></div>
+        <div class="field"><label for="closeGraceDays">Days past close date allowed</label><input id="closeGraceDays" type="number" min="0" step="1" inputmode="numeric" required></div>
+        <div class="field"><label for="minPushDays">Close date moved by (days)</label><input id="minPushDays" type="number" min="1" step="1" inputmode="numeric" required></div>
+        <div class="field"><label for="dateOrder">Date format</label><select id="dateOrder"><option value="auto">Auto</option><option value="mdy">Month first: 03/04 is March 4</option><option value="dmy">Day first: 03/04 is 3 April</option></select></div>
+      </form>
+
+      <div class="split">
+        <section class="owners" id="owners" aria-label="By owner"></section>
+        <section id="detail" aria-live="polite"></section>
+      </div>
+
+      <section class="read" id="read"></section>
+    </section>
+  </main>
+
+  <script src="src/engine.js"></script>
+  <script src="web/sample-data.js"></script>
+  <script src="web/app.js"></script>
+</body>
+</html>
